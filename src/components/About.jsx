@@ -19,7 +19,7 @@ const About = () => {
                 {/* About Section */}
                 <div className="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-2xl shadow-sm p-8 sm:p-12 mb-14 text-center">
                     <h1 className="text-4xl font-bold text-slate-900 dark:text-white mb-6">
-                        About Us
+                        About Uss
                     </h1>
                     <p className="max-w-3xl mx-auto text-lg leading-relaxed text-gray-600 dark:text-gray-300">
                         Welcome to our Velora store! We are dedicated to providing the
