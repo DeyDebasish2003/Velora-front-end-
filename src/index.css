@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap')
+layer(base);
+
+@import 'tailwindcss';
+
+@theme {
+  --font-montserrat: Montserrat, sans-serif;
+  --font-serif: "Source Serif 4", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  --shadow-custom: 0 0 15px rgba(0, 0, 0, 0.45);
+  --shadow-right: 10px 0px 10px -5px rgba(0, 0, 0, 0.45);
+
+  /* Centralized Velora Midnight Slate & Warm Amber Palette */
+  --color-brand-bg: #0b0f19;
+  --color-brand-surface: #131a2a;
+  --color-brand-border: #1e293b;
+  --color-brand-accent: #f59e0b;
+  --color-brand-accent-hover: #fbbf24;
+
+  --color-custom-blue: #f59e0b;
+
+  --color-banner-color1: #112a26;
+  --color-banner-color2: #171e31;
+  --color-banner-color3: #231c18;
+  --color-banner-color4: #1e1b2e;
+
+  --background-image-custom-gradient: linear-gradient(
+    to right,
+    #0b0f19,
+    #131a2a
+  );
+  --background-image-button-gradient: linear-gradient(
+    to right,
+    #f59e0b,
+    #d97706
+  );
+  --background-image-custom-gradient2: linear-gradient(
+    135deg,
+    #131a2a,
+    #0b0f19
+  );
+}
+
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-brand-border, currentcolor);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #020617;
+    background-image:
+      radial-gradient(at 15% 10%, rgba(245, 158, 11, 0.09) 0px, transparent 45%),
+      radial-gradient(at 85% 25%, rgba(56, 189, 248, 0.07) 0px, transparent 45%),
+      radial-gradient(at 50% 90%, rgba(245, 158, 11, 0.06) 0px, transparent 50%);
+    background-attachment: fixed;
+    color: #f8fafc;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-serif);
+  }
+}
+
+/* =========================================
+   VELORA GLASSMORPHISM UTILITIES
+   ========================================= */
+@layer utilities {
+  .glass-nav {
+    background: rgba(2, 6, 23, 0.72);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .glass-card {
+    background: rgba(15, 23, 42, 0.62);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .glass-card-hover:hover {
+    border-color: rgba(245, 158, 11, 0.4);
+    box-shadow: 0 12px 36px rgba(245, 158, 11, 0.08);
+    transform: translateY(-2px);
+  }
+
+  .glass-panel {
+    background: rgba(30, 41, 59, 0.5);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+  }
+
+  .glass-input {
+    background: rgba(15, 23, 42, 0.65);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    color: #f8fafc;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .glass-input:focus {
+    outline: none;
+    border-color: #f59e0b;
+    box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.2);
+  }
+}
+
+/* Swiper Navigation & Pagination Theme Overrides */
+.swiper-button-next,
+.swiper-button-prev {
+  color: #94a3b8 !important;
+  transition: color 0.2s ease;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  color: #f59e0b !important;
+}
+
+.swiper-pagination-bullet {
+  background: #64748b !important;
+  opacity: 0.6 !important;
+}
+
+.swiper-pagination-bullet-active {
+  background: #f59e0b !important;
+  opacity: 1 !important;
+}
+
+/* Dark theme override for MUI DataGrid in Admin Panel */
+.MuiDataGrid-root {
+  background-color: #0f172a !important;
+  color: #f1f5f9 !important;
+  border-color: #1e293b !important;
+  border-radius: 0.75rem !important;
+}
+
+.MuiDataGrid-columnHeaders,
+.MuiDataGrid-columnHeader {
+  background-color: #1e293b !important;
+  color: #f8fafc !important;
+  border-bottom: 1px solid #334155 !important;
+}
+
+.MuiDataGrid-cell {
+  color: #e2e8f0 !important;
+  border-color: #1e293b !important;
+}
+
+.MuiDataGrid-row:hover {
+  background-color: rgba(30, 41, 59, 0.7) !important;
+}
+
+.MuiDataGrid-footerContainer {
+  background-color: #0f172a !important;
+  color: #cbd5e1 !important;
+  border-top: 1px solid #1e293b !important;
+}
+
+.MuiTablePagination-root,
+.MuiTablePagination-selectIcon,
+.MuiDataGrid-sortIcon,
+.MuiDataGrid-menuIconButton {
+  color: #cbd5e1 !important;
+}
