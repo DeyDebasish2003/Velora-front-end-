@@ -3,6 +3,7 @@ import './App.css';
 import Products from './components/products/Products';
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import Home from './components/home/Home';
+import ChangePassword from "./components/ChangePassword";
 import Navbar from './components/shared/Navbar';
 import About from './components/About';
 import Contact from './components/Contact';
