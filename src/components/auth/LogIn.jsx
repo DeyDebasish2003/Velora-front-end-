@@ -83,6 +83,14 @@ const LogIn = () => {
                 to="/register">
               <span> SignUp</span></Link>  
             </p>
+
+                <p className="text-center text-sm text-slate-700 mt-6">
+            Dont remember password?
+              <Link
+                className="font-semibold underline hover:text-black"
+                to="/forgot-password">
+              <span> Forget Password</span></Link>  
+            </p>
             </form>
         </div>
     );
