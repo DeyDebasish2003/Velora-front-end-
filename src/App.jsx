@@ -10,6 +10,7 @@ import { Toaster } from 'react-hot-toast';
 import Cart from './components/cart/Cart';
 import LogIn from './components/auth/LogIn';
 import PrivateRoute from './components/PrivateRoute';
+import ForgotPassword from "./components/ForgotPassword";
 import Register from './components/auth/Register';
 import Checkout from './components/checkout/Checkout';
 import PaymentConfirmation from './components/checkout/PaymentConfirmation';
@@ -63,7 +64,7 @@ function App() {
             <Route path='/login' element={<LogIn />} />
             <Route path='/register' element={<Register />} />
           </Route>
-
+<Route path="/forgot-password" element={<ForgotPassword/>} />
           {/* Admin & Seller Dashboard Routes */}
           <Route path='/' element={<PrivateRoute adminOnly />}>
             <Route path='/admin' element={<AdminLayout />}>
