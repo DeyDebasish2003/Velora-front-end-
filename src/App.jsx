@@ -46,6 +46,7 @@ function App() {
           <Route path='/products' element={<Products />} />
           <Route path='/about' element={<About />} />
           <Route path='/contact' element={<Contact />} />
+            <Route path="/profile/change-password" element={<ChangePassword/>} />
           <Route path='/cart' element={<Cart />} />
           <Route path='/terms' element={<TermsAndConditions />} />
           <Route path='/privacy-policy' element={<PrivacyPolicy />} />
